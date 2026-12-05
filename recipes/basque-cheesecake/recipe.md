@@ -1,4 +1,4 @@
-# Basque cheesecake med Snøfrisk
+# Basque Cheesecake (Brian Lagerstrom)
 
 Baskisk ostekake med mørk, karamellisert overflate og silkemyk, kremet kjerne.
 
@@ -23,7 +23,7 @@ Baskisk ostekake med mørk, karamellisert overflate og silkemyk, kremet kjerne.
 5. Tilsett salt og hell gradvis inn kremfløten på lav hastighet.
 6. Sikt inn hvetemelet og bland på lav hastighet i 2–3 minutter. Unngå å piske inn luft.
 7. Hell røren i formen og sett den på et stekebrett.
-8. Sett kaken i ovnen og senk umiddelbart til 230 °C varmluft. Stek i ca. 35 minutter.
+8. Sett kaken i ovnen og senk umiddelbart til 230 °C varmluft. Stek i ca. 35 minutter. Følg godt med mot slutten, gjerne fra 28–30 minutter, siden ovner varierer.
 9. Overflaten skal være mørk og karamellisert, kantene faste og midten tydelig skjelvende, men ikke flytende.
 10. Avkjøl i minst 2 timer før springformen fjernes. Sett kaken i kjøleskap etter avkjøling.
 
@@ -33,7 +33,7 @@ Temperer gjerne kaken 30–60 minutter før servering.
 
 ## Tips og variasjoner
 
-Begynn å sjekke kaken etter 28–30 minutter, siden ovner varierer. Kontroller temperaturgrensen på bakepapiret; ovnen er svært varm ved innsetting.
+Kontroller temperaturgrensen på bakepapiret; ovnen er svært varm ved innsetting.
 
 ## Oppbevaring
 
