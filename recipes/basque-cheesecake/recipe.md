@@ -2,7 +2,7 @@
 
 Baskisk ostekake med mørk, karamellisert overflate og silkemyk, kremet kjerne.
 
-**Porsjoner:** 10 · **Tid:** ca. 20 minutter tilberedning, 35 minutter steking og minst 2 timer avkjøling · **Form:** 23 cm springform
+**Porsjoner:** 10 · **Tid:** ca. 20 minutter tilberedning, 35 minutter steking og minst 2 timer avkjøling (helst kjøling over natten) · **Form:** 23 cm springform
 
 ## Ingredienser
 
@@ -25,11 +25,11 @@ Baskisk ostekake med mørk, karamellisert overflate og silkemyk, kremet kjerne.
 7. Hell røren i formen og sett den på et stekebrett.
 8. Sett kaken i ovnen og senk umiddelbart til 230 °C varmluft. Stek i ca. 35 minutter. Følg godt med mot slutten, gjerne fra 28–30 minutter, siden ovner varierer.
 9. Overflaten skal være mørk og karamellisert, kantene faste og midten tydelig skjelvende, men ikke flytende.
-10. Avkjøl i minst 2 timer før springformen fjernes. Sett kaken i kjøleskap etter avkjøling.
+10. Avkjøl i minst 2 timer før springformen fjernes. Sett kaken i kjøleskap etter avkjøling, helst over natten.
 
 ## Servering
 
-Temperer gjerne kaken 30–60 minutter før servering.
+Kaken blir enda bedre når den lages dagen før og får stå i kjøleskapet over natten. Server gjerne rett fra kjøleskapet.
 
 ## Tips og variasjoner
 
