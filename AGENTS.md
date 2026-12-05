@@ -24,3 +24,13 @@ Dette repositoryet er en personlig kokebok. Oppskriftene skrives på norsk.
 
 ## Fremtidig bruk
 Agenter kan filtrere og lage ukesmenyer ut fra YAML og bruke ingrediensdata til handlelister. Porsjonsskalering av salt, krydder, væske og steketid krever vurdering.
+
+## Vedlikehold av README
+
+Når en oppskrift opprettes, endres eller slettes, skal `README.md` kontrolleres og oppdateres ved behov.
+
+- README skal inneholde en alfabetisk oversikt over alle oppskrifter under `recipes/`.
+- Hver oppskrift skal ha en direkte lenke til `recipe.md`.
+- Vis en kort kategoribeskrivelse basert på metadata, for eksempel «Indisk · Kylling · Helgemat».
+- Unngå duplikater og fjern lenker til oppskrifter som ikke lenger eksisterer.
+- Behold øvrig dokumentasjon i README uendret.
