@@ -12,7 +12,8 @@ Kokeboka/
 │   └── chicken-tikka-masala.md
 ├── templates/
 │   └── recipe.md
-└── schemas/                  # planlagt: recipe.schema.json
+└── schemas/
+    └── recipe.schema.json
 ```
 
 ## Oppskrifter
@@ -29,4 +30,4 @@ Kokeboka/
 
 Eksempel på tagger: `everyday` (hverdagsmat), `weekend` (helgemat), `family-friendly`, `freezer-friendly`, `batch-cooking`.
 
-Det maskinlesbare JSON-skjemaet er planlagt, men ennå ikke lagt til.
+Metadataene kan valideres mot [JSON Schema](schemas/recipe.schema.json) etter at YAML er lest inn. Automatisk validering i GitHub Actions er ikke konfigurert.
