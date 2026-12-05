@@ -1,0 +1,50 @@
+title: "Basque cheesecake med Snøfrisk"
+cuisine: [spanish, basque]
+meal_type: dessert
+protein: [dairy, egg]
+categories: [cake, cheesecake, baking]
+tags: [weekend, family-friendly]
+servings: 10
+prep_time: 20
+cook_time: 35
+marinate_time: 0
+difficulty: medium
+source: "https://brianlagerstrom.com/recipes/basque-cheesecake/"
+ingredients:
+  - group: "Ostekake"
+    name: "Philadelphia Naturell"
+    amount: 800
+    unit: g
+    optional: false
+    note: "4 pakker à 200 g"
+  - group: "Ostekake"
+    name: "Snøfrisk Naturell"
+    amount: 250
+    unit: g
+    optional: false
+    note: "2 pakker à 125 g"
+  - group: "Ostekake"
+    name: "Sukker"
+    amount: 350
+    unit: g
+    optional: false
+  - group: "Ostekake"
+    name: "Egg"
+    amount: 5
+    unit: stk
+    optional: false
+  - group: "Ostekake"
+    name: "Kremfløte"
+    amount: 5
+    unit: dl
+    optional: false
+  - group: "Ostekake"
+    name: "Hvetemel"
+    amount: 50
+    unit: g
+    optional: false
+  - group: "Ostekake"
+    name: "Salt"
+    amount: 5
+    unit: g
+    optional: false
