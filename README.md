@@ -21,7 +21,7 @@ Kokeboka/
 
 ## Oppskrifter
 
-- [Basque cheesecake med Snøfrisk](recipes/basque-cheesecake/recipe.md) – Baskisk · Dessert · Helgemat
+- [Basque Cheesecake (Brian Lagerstrom)](recipes/basque-cheesecake/recipe.md) – Baskisk · Dessert · Helgemat
 - [Chicken Tikka Masala](recipes/chicken-tikka-masala/recipe.md) – Indisk · Kylling · Helgemat · Frysevennlig
 
 ## Legg til en oppskrift
