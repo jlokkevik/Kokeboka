@@ -1,0 +1,18 @@
+title: "Navn på retten"
+cuisine: [italian]
+meal_type: dinner
+protein: [chicken]
+categories: [pasta]
+tags: [everyday, family-friendly]
+servings: 4
+prep_time: 15
+cook_time: 25
+marinate_time: 0
+difficulty: easy
+source: null
+ingredients:
+  - group: "Hovedrett"
+    name: "Eksempelingrediens"
+    amount: 400
+    unit: g
+    optional: false
