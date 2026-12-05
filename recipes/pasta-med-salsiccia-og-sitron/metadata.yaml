@@ -1,0 +1,73 @@
+title: "Pasta med salsiccia og sitron"
+cuisine: [italian]
+meal_type: dinner
+protein: [pork]
+categories: [pasta]
+tags: [everyday, quick]
+servings: 2
+prep_time: 10
+cook_time: 15
+marinate_time: 0
+difficulty: easy
+source: null
+ingredients:
+  - group: "Hovedrett"
+    name: "Pasta"
+    amount: 275
+    unit: g
+    optional: false
+    note: "250–300 g; spaghetti eller rigatoni"
+  - group: "Hovedrett"
+    name: "Rå salsiccia"
+    amount: 200
+    unit: g
+    optional: false
+    note: "Fjern skinnet"
+  - group: "Hovedrett"
+    name: "Hvitløk"
+    amount: 2.5
+    unit: fedd
+    optional: false
+    note: "2–3 fedd"
+  - group: "Hovedrett"
+    name: "Sitron"
+    amount: 1
+    unit: stk
+    optional: false
+    note: "Skall og saft, etter smak"
+  - group: "Hovedrett"
+    name: "Smør"
+    amount: 45
+    unit: g
+    optional: false
+    note: "40–50 g"
+  - group: "Hovedrett"
+    name: "Parmesan"
+    amount: 55
+    unit: g
+    optional: false
+    note: "50–60 g"
+  - group: "Hovedrett"
+    name: "Fersk basilikum"
+    amount: 5
+    unit: g
+    optional: false
+    note: "Ca. 1 liten neve"
+  - group: "Hovedrett"
+    name: "Pastavann"
+    amount: 1.5
+    unit: dl
+    optional: false
+    note: "1–2 dl fra pastakokingen; ikke egen innkjøpsvare"
+  - group: "Hovedrett"
+    name: "Salt"
+    amount: 0.5
+    unit: ts
+    optional: false
+    note: "Anslått mengde til sausen; i tillegg salt til pastavannet, etter smak"
+  - group: "Hovedrett"
+    name: "Nykvernet pepper"
+    amount: 0.25
+    unit: ts
+    optional: false
+    note: "Anslått mengde; etter smak"
