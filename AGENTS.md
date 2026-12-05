@@ -34,3 +34,7 @@ Når en oppskrift opprettes, endres eller slettes, skal `README.md` kontrolleres
 - Vis en kort kategoribeskrivelse basert på metadata, for eksempel «Indisk · Kylling · Helgemat».
 - Unngå duplikater og fjern lenker til oppskrifter som ikke lenger eksisterer.
 - Behold øvrig dokumentasjon i README uendret.
+
+## Personvern
+
+Kokeboka er beregnet på offentlig tilgang. Oppskrifter, metadata og commit-meldinger skal derfor ikke inneholde personopplysninger, private familieopplysninger eller annen sensitiv informasjon.
