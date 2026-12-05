@@ -8,24 +8,25 @@ Pasta med karamellisert salsiccia, frisk sitron, basilikum og en kremet smør- o
 
 - 250–300 g pasta (spaghetti eller rigatoni)
 - 200 g rå salsiccia, uten skinn
+- 1 sjalottløk eller 1 liten rødløk, finhakket
 - 2–3 fedd hvitløk, finhakket
 - 1 sitron, finrevet skall og saft
 - 40–50 g smør
 - 50–60 g finrevet parmesan
 - 1 liten neve fersk basilikum
-- 1–2 dl pastavann
+- Pastavann, etter behov
 - Salt og nykvernet pepper, etter smak
 
 ## Fremgangsmåte
 
-1. Kok pasta i godt saltet vann etter anvisningen på pakken. Ta vare på 2–3 dl pastavann før du heller av.
+1. Kok pasta i godt saltet vann etter anvisningen på pakken. Ta vare på litt pastavann før du heller av.
 2. Riv salsiccia i små biter og stek på middels–høy varme i ca. 6–8 minutter, til godt brunet, karamellisert og gjennomstekt.
-3. Senk varmen litt. Tilsett hvitløk og stek i 30–60 sekunder. Ha i litt sitronskall.
-4. Tilsett ca. 1 dl pastavann og smør. Rør til det blir en blank saus.
-5. Skvis i litt sitronsaft og smak deg frem.
+3. Senk varmen litt. Tilsett løken og stek i 2–3 minutter. Tilsett hvitløk og sitronskall, og stek ytterligere 30–60 sekunder.
+4. Tilsett smør og en skvett pastavann. Rør til sausen blir blank.
+5. Tilsett saften av én sitron.
 6. Ha pasta rett i panna og vend godt sammen. Juster med mer pastavann til kremet konsistens.
 7. Ta panna av varmen og rør inn parmesan.
-8. Vend inn basilikum. Smak til med salt, pepper og eventuelt mer sitron.
+8. Vend inn basilikum. Smak til med salt og nykvernet pepper.
 
 ## Servering
 
@@ -35,7 +36,7 @@ Server straks, mens sausen er kremet.
 
 - Ikke ha i parmesan på høy varme – da kan sausen bli kornete.
 - Brun salsiccia godt for maksimal smak.
-- Juster sitron etter smak – det skal være friskt, ikke surt.
+- Sitroner varierer i størrelse og syrlighet – sausen skal være frisk, ikke sur.
 
 ## Oppbevaring
 
