@@ -24,6 +24,12 @@ ingredients:
     optional: false
     note: "Fjern skinnet"
   - group: "Hovedrett"
+    name: "Sjalottløk"
+    amount: 1
+    unit: stk
+    optional: false
+    note: "Alternativt 1 liten rødløk; finhakket"
+  - group: "Hovedrett"
     name: "Hvitløk"
     amount: 2.5
     unit: fedd
@@ -34,7 +40,7 @@ ingredients:
     amount: 1
     unit: stk
     optional: false
-    note: "Skall og saft, etter smak"
+    note: "Finrevet skall og saft av én sitron"
   - group: "Hovedrett"
     name: "Smør"
     amount: 45
@@ -55,10 +61,10 @@ ingredients:
     note: "Ca. 1 liten neve"
   - group: "Hovedrett"
     name: "Pastavann"
-    amount: 1.5
+    amount: 0.5
     unit: dl
     optional: false
-    note: "1–2 dl fra pastakokingen; ikke egen innkjøpsvare"
+    note: "Anslått mengde; bruk en skvett og juster etter behov. Fra pastakokingen; ikke egen innkjøpsvare"
   - group: "Hovedrett"
     name: "Salt"
     amount: 0.5
