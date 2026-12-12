@@ -1,0 +1,84 @@
+title: "Pad kra pao med svinekjøtt og thaibasilikum"
+cuisine: [thai]
+meal_type: dinner
+protein: [pork, egg]
+categories: [rice, stir-fry]
+tags: [everyday, weekend, quick, mild]
+servings: 1
+prep_time: 5
+cook_time: 15
+marinate_time: 0
+difficulty: easy
+source: null
+ingredients:
+  - group: "Hovedrett"
+    name: "Svinekjøttdeig"
+    amount: 200
+    unit: g
+    optional: false
+  - group: "Hovedrett"
+    name: "Jasminris"
+    amount: 80
+    unit: g
+    optional: false
+    note: "Tørrvekt"
+  - group: "Hovedrett"
+    name: "Sjalottløk"
+    amount: 1
+    unit: stk
+    optional: false
+    note: "Finhakket"
+  - group: "Hovedrett"
+    name: "Hvitløk"
+    amount: 3
+    unit: fedd
+    optional: false
+    note: "Finhakket"
+  - group: "Hovedrett"
+    name: "Thaibasilikum"
+    amount: 15
+    unit: g
+    optional: false
+    note: "Fersk, 15–20 g"
+  - group: "Hovedrett"
+    name: "Egg"
+    amount: 2
+    unit: stk
+    optional: false
+  - group: "Hovedrett"
+    name: "Nøytral stekeolje"
+    amount: 3
+    unit: ss
+    optional: false
+    note: "Litt til kjøttet, 2–3 ss til eggene"
+  - group: "Saus"
+    name: "Østerssaus"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Saus"
+    name: "Lys soyasaus"
+    amount: 2
+    unit: ts
+    optional: false
+  - group: "Saus"
+    name: "Fiskesaus"
+    amount: 1
+    unit: ts
+    optional: false
+  - group: "Saus"
+    name: "Sukker"
+    amount: 1
+    unit: ts
+    optional: false
+  - group: "Saus"
+    name: "Vann"
+    amount: 2
+    unit: ss
+    optional: false
+  - group: "Saus"
+    name: "MSG"
+    amount: 0.125
+    unit: ts
+    optional: false
+    note: "En liten klype"
