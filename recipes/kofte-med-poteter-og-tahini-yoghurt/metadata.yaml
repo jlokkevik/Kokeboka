@@ -1,0 +1,167 @@
+title: "Köfte med sprø poteter og tahini-yoghurt"
+cuisine: [turkish, middle-eastern]
+meal_type: dinner
+protein: [lamb]
+categories: [meatballs, potatoes, tray-bake]
+tags: [weekend]
+servings: 3
+prep_time: 10
+cook_time: 40
+marinate_time: 0
+difficulty: easy
+source: null
+ingredients:
+  - group: "Poteter"
+    name: "Småpoteter"
+    amount: 650
+    unit: g
+    optional: false
+    note: "600–700 g"
+  - group: "Poteter"
+    name: "Maisenna"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Poteter"
+    name: "Spisskummen"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Poteter"
+    name: "Pul biber"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Poteter"
+    name: "Olivenolje"
+    amount: 3
+    unit: ss
+    optional: false
+  - group: "Poteter"
+    name: "Salt"
+    amount: 1
+    unit: ts
+    optional: false
+  - group: "Poteter"
+    name: "Pepper"
+    amount: 0.25
+    unit: ts
+    optional: false
+    note: "etter smak"
+  - group: "Poteter"
+    name: "Frisk mynte"
+    amount: 1.5
+    unit: ss
+    optional: false
+    note: "1–2 ss, finhakket"
+  - group: "Köfte"
+    name: "Lammekjøttdeig"
+    amount: 400
+    unit: g
+    optional: false
+  - group: "Köfte"
+    name: "Loff"
+    amount: 100
+    unit: g
+    optional: false
+    note: "blendet"
+  - group: "Köfte"
+    name: "Løk"
+    amount: 1
+    unit: stk
+    optional: false
+    note: "liten, finhakket"
+  - group: "Köfte"
+    name: "Persille"
+    amount: 50
+    unit: g
+    optional: false
+    note: "finhakket"
+  - group: "Köfte"
+    name: "Frisk mynte"
+    amount: 1.5
+    unit: ss
+    optional: false
+    note: "1–2 ss, finhakket"
+  - group: "Köfte"
+    name: "Spisskummen"
+    amount: 1
+    unit: ts
+    optional: false
+  - group: "Köfte"
+    name: "Røkt paprika"
+    amount: 1
+    unit: ts
+    optional: false
+    note: "eller chipotlepulver"
+  - group: "Köfte"
+    name: "Paprikapulver"
+    amount: 1
+    unit: ts
+    optional: false
+  - group: "Köfte"
+    name: "Pul biber"
+    amount: 1
+    unit: ts
+    optional: false
+  - group: "Köfte"
+    name: "Egg"
+    amount: 1
+    unit: stk
+    optional: false
+  - group: "Köfte"
+    name: "Olivenolje"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Köfte"
+    name: "Salt"
+    amount: 0.5
+    unit: ts
+    optional: false
+    note: "etter smak"
+  - group: "Köfte"
+    name: "Pepper"
+    amount: 0.25
+    unit: ts
+    optional: false
+    note: "etter smak"
+  - group: "Tahini-yoghurt"
+    name: "Tahini"
+    amount: 150
+    unit: g
+    optional: false
+  - group: "Tahini-yoghurt"
+    name: "Vann"
+    amount: 75
+    unit: ml
+    optional: false
+  - group: "Tahini-yoghurt"
+    name: "Sitron"
+    amount: 1
+    unit: stk
+    optional: false
+    note: "saften"
+  - group: "Tahini-yoghurt"
+    name: "Hvitløk"
+    amount: 1
+    unit: fedd
+    optional: false
+    note: "revet, etter smak"
+  - group: "Tahini-yoghurt"
+    name: "Yoghurt"
+    amount: 150
+    unit: g
+    optional: false
+  - group: "Til servering og form"
+    name: "Frisk persille"
+    amount: 1
+    unit: ss
+    optional: false
+    note: "etter smak"
+  - group: "Til servering og form"
+    name: "Olivenolje"
+    amount: 1
+    unit: ts
+    optional: false
+    note: "til smøring av formen"
