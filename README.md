@@ -23,6 +23,7 @@ Kokeboka/
 
 - [Basque Cheesecake (Brian Lagerstrom)](recipes/basque-cheesecake/recipe.md) – Baskisk · Dessert · Helgemat
 - [Chicken Tikka Masala](recipes/chicken-tikka-masala/recipe.md) – Indisk · Kylling · Helgemat · Frysevennlig
+- [Köfte med sprø poteter og tahini-yoghurt](recipes/kofte-med-poteter-og-tahini-yoghurt/recipe.md) – Tyrkiskinspirert · Lam · Helgemat
 - [Pad kra pao med svinekjøtt og basilikum](recipes/pad-kra-pao/recipe.md) – Thai · Svin · Hverdagsmat og helgemat
 - [Pasta med salsiccia og sitron](recipes/pasta-med-salsiccia-og-sitron/recipe.md) – Italiensk · Svin · Helgemat
 
