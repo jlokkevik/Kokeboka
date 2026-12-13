@@ -1,4 +1,4 @@
-title: "Pad kra pao med svinekjøtt og thaibasilikum"
+title: "Pad kra pao med svinekjøtt og basilikum"
 cuisine: [thai]
 meal_type: dinner
 protein: [pork, egg]
@@ -35,11 +35,11 @@ ingredients:
     optional: false
     note: "Finhakket"
   - group: "Hovedrett"
-    name: "Thaibasilikum"
+    name: "Basilikum"
     amount: 15
     unit: g
     optional: false
-    note: "Fersk, 15–20 g"
+    note: "Fersk, 15–20 g. Prioriter hellig basilikum, deretter thaibasilikum, deretter vanlig basilikum. Tørket anbefales ikke."
   - group: "Hovedrett"
     name: "Egg"
     amount: 2
