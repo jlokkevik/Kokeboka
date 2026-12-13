@@ -1,4 +1,4 @@
-# Pad kra pao med svinekjøtt og thaibasilikum
+# Pad kra pao med svinekjøtt og basilikum
 
 Mild thailandsk-inspirert wokrett med godt brunet svinekjøtt, aromatisk basilikum og sprøstekte egg.
 
@@ -11,7 +11,7 @@ Mild thailandsk-inspirert wokrett med godt brunet svinekjøtt, aromatisk basilik
 - 80 g jasminris (tørrvekt)
 - 1 sjalottløk, finhakket
 - 3 fedd hvitløk, finhakket
-- 15–20 g fersk thaibasilikum
+- 15–20 g fersk basilikum (helst hellig basilikum, se tips)
 - 2 egg
 - Nøytral stekeolje (litt til kjøttet, 2–3 ss til eggene)
 
@@ -30,7 +30,7 @@ Mild thailandsk-inspirert wokrett med godt brunet svinekjøtt, aromatisk basilik
 3. Varm en stekepanne godt med litt olje. Slipp svinekjøttdeigen ned i panna i små biter. La kjøttet ligge helt urørt i 3 minutter på høy varme, slik at det får en skikkelig stekeskorpe. Rør deretter og stek videre i 1–2 minutter, til kjøttet er gjennomstekt.
 4. Tilsett sjalottløk og hvitløk. Stek videre i 1–2 minutter.
 5. Hell over sausen og la den redusere i 1–2 minutter, til den kleber seg til kjøttet.
-6. Skru av varmen og vend inn thaibasilikumen.
+6. Skru av varmen og vend inn basilikumen.
 7. Stek begge eggene i 2–3 ss nøytral olje på middels høy varme. Øs varm olje over eggehvitene for å få sprø kanter og flytende plommer.
 
 ## Servering
@@ -39,9 +39,17 @@ Server kjøttet over jasminrisen med begge eggene på toppen.
 
 ## Tips og variasjoner
 
-- God stekeskorpe, rikelig med thaibasilikum og sprøstekte egg er nøkkelen.
-- Tradisjonelt brukes hellig basilikum, men thaibasilikum fungerer godt.
+- God stekeskorpe, rikelig med fersk basilikum og sprøstekte egg er nøkkelen.
 - Retten er mild og trenger verken chili eller mørk soyasaus.
+
+### Valg av basilikum – i prioritert rekkefølge
+
+1. **Hellig basilikum (holy basil / kra pao):** Det tradisjonelle og foretrukne valget. Pepperaktig, krydret og lett nellikaktig.
+2. **Thaibasilikum (horapha):** Et godt alternativ med tydelige toner av anis og lakris.
+3. **Vanlig basilikum (italiensk basilikum):** Mildere og søtere, men fungerer fint og er lett tilgjengelig i Norge.
+4. **Tørket basilikum:** Anbefales ikke, da den mangler mye av den friske aromaen som kjennetegner retten.
+
+Bruk 15–20 g fersk basilikum uansett hvilken av de tre første variantene du velger.
 
 ## Oppbevaring
 
