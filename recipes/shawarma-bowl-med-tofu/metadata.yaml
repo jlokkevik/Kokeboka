@@ -1,0 +1,290 @@
+title: "Shawarma-bowl med sprøstekt tofu, hummus og tahini-yoghurt"
+cuisine: [middle-eastern]
+meal_type: dinner
+protein: [tofu, legumes]
+categories: [bowl, vegetarian, bulgur]
+tags: [everyday, high-fiber]
+servings: 2
+prep_time: 20
+cook_time: 15
+marinate_time: 0
+difficulty: easy
+source: null
+ingredients:
+  - group: "Shawarmakrydret tofu"
+    name: "Naturell tofu"
+    amount: 270
+    unit: g
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Maisenna"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Olivenolje"
+    amount: 2
+    unit: ss
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Spisskummen"
+    amount: 2
+    unit: ts
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Malt koriander"
+    amount: 1
+    unit: ts
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Røkt paprika"
+    amount: 1
+    unit: ts
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Gurkemeie"
+    amount: 0.5
+    unit: ts
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Hvitløkspulver"
+    amount: 0.5
+    unit: ts
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Pul biber"
+    amount: 0.5
+    unit: ts
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Kanel"
+    amount: 0.25
+    unit: ts
+    optional: false
+  - group: "Shawarmakrydret tofu"
+    name: "Salt"
+    amount: 0.25
+    unit: ts
+    optional: false
+    note: "etter smak"
+  - group: "Shawarmakrydret tofu"
+    name: "Pepper"
+    amount: 0.25
+    unit: ts
+    optional: false
+    note: "etter smak"
+  - group: "Shawarmakrydret tofu"
+    name: "Olivenolje"
+    amount: 1
+    unit: ts
+    optional: false
+    note: "litt ekstra til steking, etter behov"
+  - group: "Hummus"
+    name: "Kikerter"
+    amount: 230
+    unit: g
+    optional: false
+    note: "avrent (1 boks)"
+  - group: "Hummus"
+    name: "Tahini"
+    amount: 40
+    unit: g
+    optional: false
+  - group: "Hummus"
+    name: "Sitron"
+    amount: 0.5
+    unit: stk
+    optional: false
+    note: "saften"
+  - group: "Hummus"
+    name: "Hvitløk"
+    amount: 1
+    unit: fedd
+    optional: false
+  - group: "Hummus"
+    name: "Spisskummen"
+    amount: 0.5
+    unit: ts
+    optional: false
+  - group: "Hummus"
+    name: "Salt"
+    amount: 0.5
+    unit: ts
+    optional: false
+  - group: "Hummus"
+    name: "Vann"
+    amount: 4
+    unit: ss
+    optional: false
+    note: "3–5 ss, iskaldt"
+  - group: "Tahini-yoghurt"
+    name: "Gresk yoghurt"
+    amount: 150
+    unit: g
+    optional: false
+  - group: "Tahini-yoghurt"
+    name: "Tahini"
+    amount: 40
+    unit: g
+    optional: false
+  - group: "Tahini-yoghurt"
+    name: "Sitron"
+    amount: 0.5
+    unit: stk
+    optional: false
+    note: "saften"
+  - group: "Tahini-yoghurt"
+    name: "Hvitløk"
+    amount: 1
+    unit: fedd
+    optional: false
+    note: "revet"
+  - group: "Tahini-yoghurt"
+    name: "Vann"
+    amount: 1.5
+    unit: ss
+    optional: false
+    note: "1–2 ss"
+  - group: "Tahini-yoghurt"
+    name: "Salt"
+    amount: 0.25
+    unit: ts
+    optional: false
+    note: "etter smak"
+  - group: "Bulgur"
+    name: "Bulgur"
+    amount: 120
+    unit: g
+    optional: false
+    note: "tørr"
+  - group: "Bulgur"
+    name: "Vann"
+    amount: 2.5
+    unit: dl
+    optional: false
+  - group: "Bulgur"
+    name: "Salt"
+    amount: 0.25
+    unit: ts
+    optional: false
+  - group: "Bulgur"
+    name: "Olivenolje"
+    amount: 1
+    unit: ts
+    optional: false
+    note: "til koking"
+  - group: "Bulgur"
+    name: "Olivenolje"
+    amount: 1
+    unit: ss
+    optional: false
+    note: "til servering"
+  - group: "Bulgur"
+    name: "Sitronsaft"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Bulgur"
+    name: "Frisk persille"
+    amount: 1
+    unit: ss
+    optional: false
+    note: "hakket, etter smak"
+  - group: "Bulgur"
+    name: "Frisk mynte"
+    amount: 1
+    unit: ss
+    optional: false
+    note: "hakket, etter smak"
+  - group: "Hurtigsyltet rødløk"
+    name: "Rødløk"
+    amount: 1
+    unit: stk
+    optional: false
+  - group: "Hurtigsyltet rødløk"
+    name: "Eddik 7 %"
+    amount: 0.5
+    unit: dl
+    optional: false
+  - group: "Hurtigsyltet rødløk"
+    name: "Vann"
+    amount: 0.5
+    unit: dl
+    optional: false
+  - group: "Hurtigsyltet rødløk"
+    name: "Sukker"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Hurtigsyltet rødløk"
+    name: "Salt"
+    amount: 0.5
+    unit: ts
+    optional: false
+  - group: "Hurtigsyltet rødløk"
+    name: "Sumak"
+    amount: 0.5
+    unit: ts
+    optional: true
+  - group: "Salat"
+    name: "Agurk"
+    amount: 0.5
+    unit: stk
+    optional: false
+  - group: "Salat"
+    name: "Cherrytomater"
+    amount: 150
+    unit: g
+    optional: false
+  - group: "Salat"
+    name: "Frisk persille"
+    amount: 1
+    unit: ss
+    optional: false
+    note: "hakket, etter smak"
+  - group: "Salat"
+    name: "Frisk mynte"
+    amount: 1
+    unit: ss
+    optional: false
+    note: "hakket, etter smak"
+  - group: "Salat"
+    name: "Sumak"
+    amount: 0.5
+    unit: ts
+    optional: false
+  - group: "Salat"
+    name: "Olivenolje"
+    amount: 1
+    unit: ss
+    optional: false
+  - group: "Salat"
+    name: "Sitron"
+    amount: 0.5
+    unit: stk
+    optional: false
+    note: "saften"
+  - group: "Salat"
+    name: "Salt"
+    amount: 0.25
+    unit: ts
+    optional: false
+    note: "etter smak"
+  - group: "Til servering"
+    name: "Frisk persille"
+    amount: 1
+    unit: ss
+    optional: true
+    note: "etter smak"
+  - group: "Til servering"
+    name: "Frisk mynte"
+    amount: 1
+    unit: ss
+    optional: true
+    note: "etter smak"
+  - group: "Til servering"
+    name: "Pul biber"
+    amount: 0.25
+    unit: ts
+    optional: true
+    note: "etter smak"
